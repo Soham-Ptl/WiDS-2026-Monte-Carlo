@@ -1,0 +1,36 @@
+*   e7a4bc6 Merge branch 'conflict-b'
+|\  
+| * d3afdb3 Favourite game: Poker
+* | da6eac0 Favourite game: Blackjack
+|/  
+*   518186d Merge branch 'conflict-b'
+|\  
+| * fd0c2a0 Favourite game: Blackjack
+* | 87261ad Favourite game: Blackjack
+|/  
+* 113e9aa Copied week1 material
+*   2ee9aae Merge pull request #1 from Soham-Ptl/git-practice
+|\  
+| * f88dc9f Add .gitignore
+| * 19f2e26 Add dice roll average calculation
+| * 2b19ded Add about me
+|/  
+* 38b6d11 README: link Git guide and assignment from Week 0
+* 41b827c Add Week 0 Git assignment
+* aef9e16 Add Git & GitHub guide for mentees
+* 2a02a95 numpy tut: re-run notebook to refresh saved outputs
+* 5121db5 matplotlib tut: drop removed np_load argument in hillshading example
+* 429eece matplotlib tut: drop deprecated vert=True from boxplot
+* c08294d matplotlib tut: use tick_labels= in boxplot
+* dec7fd4 numpy tut: fix typos
+* 45976b0 numpy tut: remove reference to nonexistent 'exercises E2'
+* 48dfe68 numpy tut: fix comment claiming .shape gives the number of dimensions
+* f45d8ac numpy tut: explain floating-point det/inv of singular matrix
+* 30dfb16 numpy tut: keep Run All going past intentional error demos
+* 5e6b473 Update 02_sampling_error_and_confidence_intervals.ipynb
+* 0beb288 Update 01_monte_carlo_classics.ipynb
+* 9c6ec03 Update 01_monte_carlo_classics.ipynb
+* d0b510a Update 01_monte_carlo_classics.ipynb
+* fb67a50 Update 01_monte_carlo_classics.ipynb
+* 959b437 Update 01_monte_carlo_classics.ipynb
+* b25ec64 Create 02_sampling_error_and_confidence_intervals.ipynb
